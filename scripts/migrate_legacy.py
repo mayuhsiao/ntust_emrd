@@ -547,6 +547,11 @@ CONTENT_CORRECTIONS: dict[str, list[tuple[str, str]]] = {
          "<td>臺科大 營建系 副教授<br>"),
     ],
     "page:contact": _DEPUTY_EXECUTIVE,
+    # 學程聯繫窗口更換（2026-12-18 學程提供）；新版資訊不列 Office Time
+    "page:faculty/office": [
+        ("黃莉媛 Lily Huang", "許博硯 (Paul)"),
+        ("<br> <strong>Office Time：</strong>M-F: 9:00~12:00, 13:30~17:00&nbsp;", ""),
+    ],
     "page:faculty/internal": [
         ("<td>蔡孟霖&nbsp; 副教授兼EMRD副執行長</td>", "<td>蔡孟霖&nbsp; 副教授</td>"),
         ("<td>蔡孟涵　副教授</td>", "<td>蔡孟涵　副教授兼EMRD副執行長</td>"),

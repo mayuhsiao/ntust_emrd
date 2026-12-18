@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
     // Windows 部署包的建置產物（內含打包後的網站）
     "deploy/windows/bundle/**",
     "dist/**",
+    // 本機文件與工具（.gitignore 已排除，不進版控）
+    "文件/**",
   ]),
 ]);
 
